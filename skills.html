@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Explore Your Name's web development and design skills.">
+  <title>Skills — Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Your Name, home"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span></button>
+      <ul class="nav-links" id="primary-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link active" href="skills.html" aria-current="page">Skills</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="section container" aria-labelledby="skills-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow">TOOLS OF THE TRADE</p>
+          <h1 class="page-title" id="skills-title">What I bring <span class="accent-text">to the table.</span></h1>
+        </div>
+        <p>A growing toolkit for designing, building, and polishing the details that make a product feel right.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-list">
+          <div class="skill-item"><div class="skill-label"><span>HTML &amp; CSS</span><span>90%</span></div><div class="skill-track" role="progressbar" aria-label="HTML and CSS proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><span style="--progress: 90%"></span></div></div>
+          <div class="skill-item"><div class="skill-label"><span>JavaScript</span><span>82%</span></div><div class="skill-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"><span style="--progress: 82%"></span></div></div>
+          <div class="skill-item"><div class="skill-label"><span>UI &amp; UX Design</span><span>76%</span></div><div class="skill-track" role="progressbar" aria-label="UI and UX design proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100"><span style="--progress: 76%"></span></div></div>
+          <div class="skill-item"><div class="skill-label"><span>Responsive Design</span><span>88%</span></div><div class="skill-track" role="progressbar" aria-label="Responsive design proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><span style="--progress: 88%"></span></div></div>
+        </div>
+        <div class="toolbox-card">
+          <span class="toolbox-icon" aria-hidden="true">✦</span>
+          <h2>My approach</h2>
+          <p>Stay curious, keep it simple, and sweat the details that make the experience better.</p>
+          <div class="tag-list"><span>Accessible</span><span>Collaborative</span><span>Always learning</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <p>Designed with intention. Built with care.</p>
+      <a class="back-to-top" href="#">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

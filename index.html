@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="A personal portfolio showcasing selected projects, skills, and ways to get in touch.">
+  <title>Your Name — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Your Name, home"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span></button>
+      <ul class="nav-links" id="primary-menu">
+        <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="skills.html">Skills</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1 id="hero-title">Hi, I’m <span class="accent-text">Your Name.</span><br>I build things for the web.</h1>
+        <p class="hero-description">A thoughtful developer and creative problem-solver turning ideas into useful, human-centered digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="projects.html">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="social-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>✦</span><span>✳</span><span>◉</span></div>
+          <p>Curious by nature. <strong>Committed to craft.</strong></p>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration representing creative work">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-sun"></div>
+        <div class="art-card card-top"><span class="card-icon">✳</span><span>Ideas, made real.</span></div>
+        <div class="art-card card-bottom"><span class="mini-bars"><i></i><i></i><i></i><i></i></span><span>Always learning</span></div>
+        <span class="art-sparkle sparkle-one">✦</span><span class="art-sparkle sparkle-two">✳</span>
+        <span class="art-label">DESIGN <span>+</span> CODE</span>
+      </div>
+      <a class="scroll-cue" href="about.html"><span class="scroll-line"></span> GET TO KNOW ME</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <p>Designed with intention. Built with care.</p>
+      <a class="back-to-top" href="index.html">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

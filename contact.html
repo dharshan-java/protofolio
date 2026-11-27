@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Contact Your Name about a project, opportunity, or collaboration.">
+  <title>Contact — Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Your Name, home"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span></button>
+      <ul class="nav-links" id="primary-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="skills.html">Skills</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link nav-contact active" href="contact.html" aria-current="page">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="inner-page contact-section">
+    <section class="section container" aria-labelledby="contact-title">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">HAVE A GOOD ONE IN MIND?</p>
+          <h1 class="page-title" id="contact-title">Let’s make<br>something <span class="accent-text">matter.</span></h1>
+          <p>I’m always happy to hear about interesting projects, new ideas, or just to say hello.</p>
+          <a class="email-link" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          <p class="email-note">Remember to replace this sample email address.</p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required><span class="field-error" id="name-error"></span></div>
+          <div class="form-row"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required><span class="field-error" id="email-error"></span></div>
+          <div class="form-row"><label for="message">A little about your project</label><textarea id="message" name="message" rows="4" placeholder="What are you dreaming up?" required></textarea><span class="field-error" id="message-error"></span></div>
+          <button class="button button-primary submit-button" type="submit">Validate my message <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          <p class="form-note">This demo validates your details in the browser; it does not send or store your message.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">Y</span> yourname<span class="brand-dot">.</span></a>
+      <p>Designed with intention. Built with care.</p>
+      <a class="back-to-top" href="#">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
